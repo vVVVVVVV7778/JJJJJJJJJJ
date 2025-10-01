@@ -1,0 +1,392 @@
+/* ================================================================
+   CSS ESTILIZADO E COLORIDO PARA A JJ AUTO PEÇAS
+   ================================================================ */
+
+/* ------------------------------
+   RESET BÁSICO
+--------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ------------------------------
+   CABEÇALHO
+--------------------------------*/
+.topo {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topo h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.topo p {
+    font-size: 14px;
+}
+
+/* ------------------------------
+   MENU DE NAVEGAÇÃO
+--------------------------------*/
+.menu {
+    background: #333;
+    padding: 10px 0;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu ul li {
+    margin: 5px 15px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    background: #ff512f;
+    color: #fff;
+    box-shadow: 0 0 8px #ff512f;
+}
+
+/* ------------------------------
+   BANNER DESTAQUE
+--------------------------------*/
+.banner {
+    background: url('https://picsum.photos/1200/400?car') no-repeat center center/cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.banner-texto {
+    position: relative;
+    z-index: 2;
+}
+
+.banner-texto h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.banner-texto p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.botao-banner {
+    background: #ff512f;
+    padding: 12px 24px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-banner:hover {
+    background: #dd2476;
+    box-shadow: 0 0 12px #dd2476;
+}
+
+/* ------------------------------
+   SEÇÃO SOBRE
+--------------------------------*/
+.sobre {
+    background: #fff;
+    padding: 40px;
+    text-align: center;
+}
+
+.sobre h2 {
+    color: #dd2476;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 800px;
+    margin: 0 auto 15px;
+}
+
+/* ------------------------------
+   CATEGORIAS
+--------------------------------*/
+.categorias {
+    background: #f0f0f0;
+    padding: 50px;
+    text-align: center;
+}
+
+.categorias h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #ff512f;
+}
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.categoria {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.categoria:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+/* ------------------------------
+   PRODUTOS
+--------------------------------*/
+.produtos {
+    padding: 50px;
+    background: #fff;
+    text-align: center;
+}
+
+.produtos h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #dd2476;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ff512f;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.preco {
+    font-weight: bold;
+    font-size: 16px;
+    color: #dd2476;
+}
+
+/* ------------------------------
+   FAQ
+--------------------------------*/
+.faq {
+    background: #f9f9f9;
+    padding: 50px;
+}
+
+.faq h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #ff512f;
+    text-align: center;
+}
+
+.faq-item {
+    margin-bottom: 20px;
+    padding: 20px;
+    border-left: 5px solid #dd2476;
+    background: white;
+    border-radius: 8px;
+}
+
+/* ------------------------------
+   DICAS AUTOMOTIVAS
+--------------------------------*/
+.dicas {
+    background: #fff;
+    padding: 50px;
+}
+
+.dicas h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #dd2476;
+    text-align: center;
+}
+
+.dicas article {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #f7f7f7;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.dicas article:hover {
+    background: #ffe8f1;
+}
+
+/* ------------------------------
+   DEPOIMENTOS
+--------------------------------*/
+.depoimentos {
+    padding: 50px;
+    background: linear-gradient(90deg, #dd2476, #ff512f);
+    color: white;
+    text-align: center;
+}
+
+.depoimentos h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.depoimentos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.depoimento {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* ------------------------------
+   FORMULÁRIO DE CONTATO
+--------------------------------*/
+.contato {
+    background: #fff;
+    padding: 50px;
+    text-align: center;
+}
+
+.contato h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #ff512f;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-contato button {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-contato button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* ------------------------------
+   RODAPÉ
+--------------------------------*/
+.rodape {
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ------------------------------
+   RESPONSIVIDADE
+--------------------------------*/
+@media (max-width: 768px) {
+    .topo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu ul {
+        flex-direction: column;
+    }
+
+    .banner {
+        height: 300px;
+    }
+
+    .banner-texto h2 {
+        font-size: 28px;
+    }
+
+    .produtos-grid,
+    .categorias-grid,
+    .depoimentos-grid {
+        grid-template-columns: 1fr;
+    }
+}
